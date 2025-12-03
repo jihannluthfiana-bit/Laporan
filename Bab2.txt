@@ -1,1 +1,4 @@
 Landasan Teori 
+DFD
+SRS
+Flowchart
